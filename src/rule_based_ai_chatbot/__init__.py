@@ -1,2 +1,5 @@
-def main() -> None:
-    print("Hello from rule-based-ai-chatbot!")
+"""Rule-Based AI Chatbot."""
+
+from .chatbot import main
+
+__all__ = ["main"]

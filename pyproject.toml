@@ -4,9 +4,11 @@ version = "0.1.0"
 description = "A professional rule-based AI chatbot built with Python."
 readme = "README.md"
 requires-python = ">=3.14"
+
 authors = [
-    { name = "Hassan Javed", email = "139629325+hassan-javed321@users.noreply.github.com" }
+    { name = "Hassan Javed", email = "hassanjaved777786@gmail.com" }
 ]
+
 keywords = [
     "python",
     "chatbot",
@@ -14,6 +16,7 @@ keywords = [
     "rule-based",
     "cli",
 ]
+
 dependencies = []
 
 [project.scripts]
